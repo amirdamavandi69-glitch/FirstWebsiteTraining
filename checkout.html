@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سبد خرید</title>
+    <link rel="stylesheet" href="CSS/stylecheckout.css">
+    <link rel="stylesheet" href="CSS/Styles.css">
+</head>
+
+<body>
+    <nav>
+            <div class="mobilenavbar hidden">
+                <i id="mynavbtn" class="fa fa-bars" aria-hidden="true"></i>
+                <a href="">LOGO</a>
+            </div>
+
+            <div id="desktopnav" class="navbar">
+                <a>خانه </a>
+                <a>محصولات </a>
+                <a>وبلاگ </a>
+                <a>تماس با ما</a>
+                <a>درباره ما</a>
+                <a>logo</a>
+            </div>
+
+        </nav>
+
+    <div class="cart-container">
+        <h1>🛒 سبد خرید شما</h1>
+
+        <!-- آیتم محصول -->
+        <div class="cart-item">
+            <img src="Asset/Image/bookimage/download.jpg" alt="محصول" class="cart-img">
+            <div class="cart-info">
+                <h2 class="cart-title">کتاب نمونه</h2>
+                <p class="cart-desc">این یک نمونه از صفحات طراحی شده توسط امیرحسین دماوندی است . این صفحات قطعا مشکلات
+                    داره . لطفا بهم بگید که مشکلاتش چیه؟</p>
+                <span class="cart-price">150,000 تومان</span>
+            </div>
+            <button class="remove-btn" onclick="removeItem(this)">❌</button>
+        </div>
+
+        <!-- آیتم دوم -->
+        <div class="cart-item">
+            <img src="Asset/Image/bookimage/download (2).jpg" alt="محصول" class="cart-img">
+            <div class="cart-info">
+                <h2 class="cart-title">کتاب دوم</h2>
+                <p class="cart-desc">توضیح کوتاه درباره کتاب دوم.</p>
+                <span class="cart-price">120,000 تومان</span>
+            </div>
+            <button class="remove-btn" onclick="removeItem(this)">❌</button>
+        </div>
+
+        <!-- جمع کل -->
+        <div class="cart-total">
+            <span>جمع کل:</span>
+            <strong id="total-price">270,000 تومان</strong>
+        </div>
+
+    </div>
+    <footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- درباره ما -->
+        <div class="footer-section">
+            <h3>درباره ما</h3>
+            <p>
+                من یک برنامه نویس تازه کارم که میخوام با این سایت تمرین برنامه نویسی کنم و اولین پروژمو بنویسم . لطفا با فرستادن نظراتتون برام بهم کمک کنید
+            </p>
+        </div>
+
+        <!-- ارتباط با ما -->
+        <div class="footer-section">
+            <h3>ارتباط با ما</h3>
+            <ul>
+                <li>تلفن: 09191165314</li>
+                <li>ایمیل: Amirhosein.damavandi@sunich.org</li>
+                <li>آدرس: فیروزکوه خیابان دشت ناصر</li>
+            </ul>
+        </div>
+
+        <!-- شبکه‌های اجتماعی و اینماد -->
+        <div class="footer-section">
+            <h3>ما را دنبال کنید</h3>
+            <div class="social-icons">
+                <a href="#"><img src="Asset/Image/icons/enamad.png" alt="اینماد"></a>
+                <a href="#"><img src="Asset/Image/icons/telegram.png" alt="تلگرام"></a>
+                <a href="#"><img src="Asset/Image/icons/instagram.png" alt="اینستاگرام"></a>
+            </div>
+        </div>
+
+    </div>
+    <div class="footer-bottom">
+        <p>© 2025 کلیه حقوق محفوظ است</p>
+    </div>
+</footer>
+
+    <script src="JavaScript/Script.js"></script>
+</body>
+
+</html>
